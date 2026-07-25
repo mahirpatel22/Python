@@ -1,0 +1,4 @@
+# 10. Write a program to print multiplication table of n using for loops in reversed order.
+n =int(input("enter a number:"))
+for i in range(1,11):
+   print(f" the reverse tabes of { n} * {11-i} is a {n*(11-i)}")
